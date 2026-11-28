@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T07:03:27.190Z",
+  "generatedAt": "2026-11-28T19:44:47.789Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -72,8 +72,19 @@
         },
         {
           "month": "2027-04",
-          "best": null,
-          "offers": 0,
+          "best": {
+            "price": 848,
+            "departDate": "2027-04-10",
+            "returnDate": "2027-04-24",
+            "stayDays": 14,
+            "originAirport": "CDG",
+            "destinationAirport": "MEX",
+            "airline": "EI",
+            "transfers": 2,
+            "returnTransfers": 2,
+            "link": "https://www.aviasales.fr/search/PAR1004MEX24041?t=EI18073629001807418700001410CDGDUBORDMEX18085455001808656500001370MEXORDDUBCDG_cfccb5e2375a12a0893a73c77ffe7577_75831&search_date=28112026&expected_price_uuid=01a22227-1d17-8040-aad6-38fe71638852&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8vn3rlvApMWXblxcbupIug&expected_price_source=share&expected_price_currency=eur&expected_price=848"
+          },
+          "offers": 1,
           "failed": false
         },
         {
@@ -149,16 +160,16 @@
         {
           "month": "2027-02",
           "best": {
-            "price": 806,
-            "departDate": "2027-02-01",
-            "returnDate": "2027-02-28",
-            "stayDays": 27,
+            "price": 821,
+            "departDate": "2027-02-25",
+            "returnDate": "2027-03-14",
+            "stayDays": 17,
             "originAirport": "CDG",
             "destinationAirport": "HND",
             "airline": "CA",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR0102TYO28021?t=CA18015102001801597800000980CDGPEKHND18038034001803836400001030HNDPEKCDG_123992ff3825234b89116e1018504c4b_72408&search_date=27112026&expected_price_uuid=01a21beb-cf0c-8040-a63d-65f9bff1d2f4&static_fare_key=TY%7CP1%7CH0%7CL1_2_46%7CCH1%7CR0%7CTBC1&itinerary_key=y_mAU3hHV2lDbIz4NUXFsA&expected_price_source=share&expected_price_currency=eur&expected_price=806"
+            "link": "https://www.aviasales.fr/search/PAR2502TYO14031?t=CA18035838001803677400001080CDGPEKHND18050340001805132400002120HNDPEKCDG_c69728c969807586783e6f45aa3d122d_73790&search_date=24112026&expected_price_uuid=01a20aee-c69a-8031-28a8-370386621bde&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=LbX3eZlf0_uLmkX9DiLnLg&expected_price_source=share&expected_price_currency=eur&expected_price=821"
           },
           "offers": 5,
           "failed": false
@@ -183,35 +194,35 @@
         {
           "month": "2027-04",
           "best": {
-            "price": 899,
-            "departDate": "2027-04-05",
-            "returnDate": "2027-04-25",
-            "stayDays": 20,
-            "originAirport": "CDG",
-            "destinationAirport": "HND",
-            "airline": "AI",
-            "transfers": 1,
-            "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR0504TYO25041?t=VN18069291001807084500002170CDGDELHND18086454001808722800001710NRTHANCDG_3911a66a9c180fb8e221770b93ae8e95_81246&search_date=25112026&expected_price_uuid=01a2124c-7479-8030-6456-a30b2ccc0b9a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GIyPR6x9EXyMi3r7KoLAUg&expected_price_source=share&expected_price_currency=eur&expected_price=899"
+            "price": 908,
+            "departDate": "2027-04-13",
+            "returnDate": "2027-05-04",
+            "stayDays": 21,
+            "originAirport": "ORY",
+            "destinationAirport": "NRT",
+            "airline": "TO",
+            "transfers": 2,
+            "returnTransfers": 3,
+            "link": "https://www.aviasales.fr/search/PAR1304TYO04051?t=TR18076254001807859100003475ORYATHSINNRT18094188001809627600003900NRTSINKULPEKCDG_e807991c7b3493b799a82e73292b2df6_81181&search_date=22112026&expected_price_uuid=01a20299-1186-8030-68cd-31bccc931962&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6QoTr5JwdIoZim7Wm6VqYg&expected_price_source=share&expected_price_currency=eur&expected_price=908"
           },
-          "offers": 6,
+          "offers": 5,
           "failed": false
         },
         {
           "month": "2027-05",
           "best": {
-            "price": 650,
-            "departDate": "2027-05-04",
-            "returnDate": "2027-05-18",
-            "stayDays": 14,
+            "price": 641,
+            "departDate": "2027-05-12",
+            "returnDate": "2027-05-27",
+            "stayDays": 15,
             "originAirport": "CDG",
             "destinationAirport": "HND",
             "airline": "AI",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR0405TYO18051?t=AI18094347001809590100002170CDGDELHND18106410001810725300001825HNDDELCDG_949cc818814d5db2be228e7d1441fa46_58402&search_date=27112026&expected_price_uuid=01a21e42-d308-8030-a6ee-b74cd1878e19&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=UGctsjKDBOx71wHhaL4Plg&expected_price_source=share&expected_price_currency=eur&expected_price=650"
+            "link": "https://www.aviasales.fr/search/PAR1205TYO27051?t=AI18101259001810281300002170CDGDELHND18114186001811531700002305HNDDELCDG_0bdf30cc9ff1c1c7262c756f90a76514_57320&search_date=28112026&expected_price_uuid=01a22321-7b97-8030-aa4d-ab6097dd8b51&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=-_krCvQkIo3ows5tlqsU9w&expected_price_source=share&expected_price_currency=eur&expected_price=641"
           },
-          "offers": 15,
+          "offers": 16,
           "failed": false
         }
       ]
