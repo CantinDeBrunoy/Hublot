@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T12:40:30.636Z",
+  "generatedAt": "2026-12-17T21:54:45.925Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -170,16 +170,16 @@
         {
           "month": "2027-02",
           "best": {
-            "price": 738,
+            "price": 793,
             "departDate": "2027-02-01",
             "returnDate": "2027-03-07",
             "stayDays": 34,
             "originAirport": "CDG",
-            "destinationAirport": "HND",
-            "airline": "CA",
+            "destinationAirport": "NRT",
+            "airline": "MU",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR0102TYO07031?t=CA18014814001801597800001460CDGPEKHND18044292001804527600002120HNDPEKCDG_5377e6330fedacab165d2b247a67c3d5_65463&search_date=10122026&expected_price_uuid=01a26117-726b-8030-e768-f428ca0b2c77&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=b0kZkl2cM6wEtZ2ViDdVQg&expected_price_source=share&expected_price_currency=eur&expected_price=738"
+            "link": "https://www.aviasales.fr/search/PAR0102TYO07031?t=MU18014847001801572600000985CDGPVGNRT18044169001804485600001625NRTPVGCDG_185122f20ad9a26091fc45bd11a7cd2e_70840&search_date=15122026&expected_price_uuid=01a27952-fe34-8040-2fc1-cb09aec1306c&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=fEeVlL55YWW3w5N-0PbdiQ&expected_price_source=share&expected_price_currency=eur&expected_price=793"
           },
           "offers": 5,
           "failed": false
@@ -198,7 +198,7 @@
             "returnTransfers": 3,
             "link": "https://www.aviasales.fr/search/PAR2703TYO18041?t=TR18061587001806368400003015ORYATHSINHND18080364001808223600003540NRTSINATHVCEORY_e23a3e2831c6edb46925c77fb25b5348_76002&search_date=15122026&expected_price_uuid=01a27a3c-3f4f-8030-a5b6-651aebeb356d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q8zzaUqwnu1zUfEM8dI-8Q&expected_price_source=share&expected_price_currency=eur&expected_price=850"
           },
-          "offers": 16,
+          "offers": 17,
           "failed": false
         },
         {
