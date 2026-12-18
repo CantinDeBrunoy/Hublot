@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:54:45.925Z",
+  "generatedAt": "2026-12-18T04:41:31.875Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -187,18 +187,18 @@
         {
           "month": "2027-03",
           "best": {
-            "price": 850,
+            "price": 837,
             "departDate": "2027-03-27",
-            "returnDate": "2027-04-18",
-            "stayDays": 22,
+            "returnDate": "2027-04-10",
+            "stayDays": 14,
             "originAirport": "ORY",
-            "destinationAirport": "HND",
+            "destinationAirport": "NRT",
             "airline": "TO",
             "transfers": 2,
-            "returnTransfers": 3,
-            "link": "https://www.aviasales.fr/search/PAR2703TYO18041?t=TR18061587001806368400003015ORYATHSINHND18080364001808223600003540NRTSINATHVCEORY_e23a3e2831c6edb46925c77fb25b5348_76002&search_date=15122026&expected_price_uuid=01a27a3c-3f4f-8030-a5b6-651aebeb356d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q8zzaUqwnu1zUfEM8dI-8Q&expected_price_source=share&expected_price_currency=eur&expected_price=850"
+            "returnTransfers": 2,
+            "link": "https://www.aviasales.fr/search/PAR2703TYO10041?t=TR18061317001806390300003830ORYATHSINNRT18073233001807452000002565HNDSINATHORY_66e00ec335f4662685860d6d8f2ae141_74828&search_date=17122026&expected_price_uuid=01a28601-3ee4-8030-6d41-d8b2c9fada08&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dwHKH658mxdlMn69riX3Pg&expected_price_source=share&expected_price_currency=eur&expected_price=837"
           },
-          "offers": 17,
+          "offers": 18,
           "failed": false
         },
         {
