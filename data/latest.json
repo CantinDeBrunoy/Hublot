@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T04:41:31.875Z",
+  "generatedAt": "2026-12-18T12:16:53.342Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -49,7 +49,7 @@
             "returnTransfers": 2,
             "link": "https://www.aviasales.fr/search/PAR2701MEX10021?t=LH18010326001801162800002590ORYBIOFRAMEX18022887001802384100001170MEXMUCBIOORY_007b4395418c9289b9abac07df30ab00_66919&search_date=15122026&expected_price_uuid=01a27989-c6a9-8031-6671-d405090044fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IEz92TwBkF4yu33npHdBow&expected_price_source=share&expected_price_currency=eur&expected_price=748"
           },
-          "offers": 7,
+          "offers": 3,
           "failed": false
         },
         {
@@ -221,7 +221,7 @@
         {
           "month": "2027-05",
           "best": {
-            "price": 882,
+            "price": 902,
             "departDate": "2027-05-04",
             "returnDate": "2027-05-25",
             "stayDays": 21,
@@ -230,7 +230,7 @@
             "airline": "TO",
             "transfers": 2,
             "returnTransfers": 2,
-            "link": "https://www.aviasales.fr/search/PAR0405TYO25051?t=TR18094122001809651600003570ORYATHSINHND18112353001811355600002425NRTICNPEKCDG_98234063c8d0cc664972b2986ba027a1_79007&search_date=15122026&expected_price_uuid=01a278a0-db32-8030-2c50-4693005226ca&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oURq4x06xtG3H71YCgDcog&expected_price_source=share&expected_price_currency=eur&expected_price=882"
+            "link": "https://www.aviasales.fr/search/PAR0405TYO25051?t=TR18094122001809651600003570ORYATHSINHND18112353001811355600002425NRTICNPEKCDG_98234063c8d0cc664972b2986ba027a1_80229&search_date=18122026&expected_price_uuid=01a288bc-ddf0-8031-2db1-c3d802656ed6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oURq4x06xtG3H71YCgDcog&expected_price_source=share&expected_price_currency=eur&expected_price=902"
           },
           "offers": 5,
           "failed": false
