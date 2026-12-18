@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T12:16:53.342Z",
+  "generatedAt": "2026-12-18T21:43:33.132Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -32,7 +32,7 @@
             "returnTransfers": 2,
             "link": "https://www.aviasales.fr/search/PAR1912MEX03011?t=UA17976708001797708900001055CDGSFOMEX17989986001799133900001835MEXIAHEWRCDG_735992a42d99e665a14c1eb9241d4f0f_132221&search_date=12122026&expected_price_uuid=01a26bc2-c9a8-8030-a0cf-1874cd8b67dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pED__9V1D3SmfdYL7ZLYmQ&expected_price_source=share&expected_price_currency=eur&expected_price=1478"
           },
-          "offers": 2,
+          "offers": 3,
           "failed": false
         },
         {
@@ -72,18 +72,18 @@
         {
           "month": "2027-03",
           "best": {
-            "price": 900,
-            "departDate": "2027-03-13",
-            "returnDate": "2027-03-27",
-            "stayDays": 14,
-            "originAirport": "ORY",
+            "price": 938,
+            "departDate": "2027-03-04",
+            "returnDate": "2027-04-29",
+            "stayDays": 56,
+            "originAirport": "CDG",
             "destinationAirport": "MEX",
-            "airline": "IB",
+            "airline": "AV",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR1303MEX27031?t=IB18049329001804963200000925ORYMADMEX18061059001806185700000910MEXMADORY_ad42b19ce0f137efe247907b4d22f63c_80328&search_date=11122026&expected_price_uuid=01a265b6-8736-8030-63a2-179d3e24ce87&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=lMtObJ-4yx9qLl5USCBpvg&expected_price_source=share&expected_price_currency=eur&expected_price=900"
+            "link": "https://www.aviasales.fr/search/PAR0403MEX29041?t=AV18041508001804200900001255CDGBOGMEX18089745001809068100001080MEXBOGCDG_aedc56d716fdbb6a9a348bca41aa3983_83876&search_date=14122026&expected_price_uuid=01a274ef-5491-8031-6d92-aaa70e9b0cc8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5FYjj0-mD_p0Q5Z3puy3eg&expected_price_source=share&expected_price_currency=eur&expected_price=938"
           },
-          "offers": 2,
+          "offers": 1,
           "failed": false
         },
         {
@@ -221,7 +221,7 @@
         {
           "month": "2027-05",
           "best": {
-            "price": 902,
+            "price": 905,
             "departDate": "2027-05-04",
             "returnDate": "2027-05-25",
             "stayDays": 21,
@@ -230,9 +230,9 @@
             "airline": "TO",
             "transfers": 2,
             "returnTransfers": 2,
-            "link": "https://www.aviasales.fr/search/PAR0405TYO25051?t=TR18094122001809651600003570ORYATHSINHND18112353001811355600002425NRTICNPEKCDG_98234063c8d0cc664972b2986ba027a1_80229&search_date=18122026&expected_price_uuid=01a288bc-ddf0-8031-2db1-c3d802656ed6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oURq4x06xtG3H71YCgDcog&expected_price_source=share&expected_price_currency=eur&expected_price=902"
+            "link": "https://www.aviasales.fr/search/PAR0405TYO25051?t=TR18094122001809651600003570ORYATHSINHND18112353001811355600002425NRTICNPEKCDG_98234063c8d0cc664972b2986ba027a1_80229&search_date=18122026&expected_price_uuid=01a288bc-ddf0-8031-2db1-c3d802656ed6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oURq4x06xtG3H71YCgDcog&expected_price_source=share&expected_price_currency=eur&expected_price=905"
           },
-          "offers": 5,
+          "offers": 6,
           "failed": false
         }
       ]
