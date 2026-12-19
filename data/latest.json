@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T04:33:45.035Z",
+  "generatedAt": "2026-12-19T11:42:47.302Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -22,17 +22,17 @@
           "month": "2026-12",
           "best": {
             "price": 1478,
-            "departDate": "2026-12-19",
+            "departDate": "2026-12-20",
             "returnDate": "2027-01-03",
-            "stayDays": 15,
+            "stayDays": 14,
             "originAirport": "CDG",
             "destinationAirport": "MEX",
             "airline": "UA",
             "transfers": 1,
             "returnTransfers": 2,
-            "link": "https://www.aviasales.fr/search/PAR1912MEX03011?t=UA17976708001797708900001055CDGSFOMEX17989986001799133900001835MEXIAHEWRCDG_735992a42d99e665a14c1eb9241d4f0f_132221&search_date=12122026&expected_price_uuid=01a26bc2-c9a8-8030-a0cf-1874cd8b67dd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pED__9V1D3SmfdYL7ZLYmQ&expected_price_source=share&expected_price_currency=eur&expected_price=1478"
+            "link": "https://www.aviasales.fr/search/PAR2012MEX03011?t=UA17977689001797803400000995CDGIADMEX17989986001799133900001835MEXIAHEWRCDG_85ecfcfe112f3d611ddc36d98c4ff3cd_132221&search_date=12122026&expected_price_uuid=01a26be2-e8bc-8031-211a-d92d5e3a6158&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7XAWb1wQl1STHZIwZeWKqQ&expected_price_source=share&expected_price_currency=eur&expected_price=1478"
           },
-          "offers": 3,
+          "offers": 2,
           "failed": false
         },
         {
@@ -49,7 +49,7 @@
             "returnTransfers": 2,
             "link": "https://www.aviasales.fr/search/PAR2701MEX10021?t=LH18010326001801162800002590ORYBIOFRAMEX18022887001802384100001170MEXMUCBIOORY_007b4395418c9289b9abac07df30ab00_66919&search_date=15122026&expected_price_uuid=01a27989-c6a9-8031-6671-d405090044fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IEz92TwBkF4yu33npHdBow&expected_price_source=share&expected_price_currency=eur&expected_price=748"
           },
-          "offers": 3,
+          "offers": 2,
           "failed": false
         },
         {
@@ -198,7 +198,7 @@
             "returnTransfers": 2,
             "link": "https://www.aviasales.fr/search/PAR2703TYO10041?t=TR18061317001806390300003830ORYATHSINNRT18073233001807452000002565HNDSINATHORY_66e00ec335f4662685860d6d8f2ae141_74828&search_date=17122026&expected_price_uuid=01a28601-3ee4-8030-6d41-d8b2c9fada08&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dwHKH658mxdlMn69riX3Pg&expected_price_source=share&expected_price_currency=eur&expected_price=837"
           },
-          "offers": 18,
+          "offers": 19,
           "failed": false
         },
         {
