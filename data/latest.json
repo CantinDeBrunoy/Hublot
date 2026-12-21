@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T21:17:51.332Z",
+  "generatedAt": "2026-12-21T04:48:38.502Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -49,7 +49,7 @@
             "returnTransfers": 2,
             "link": "https://www.aviasales.fr/search/PAR2701MEX10021?t=LH18010326001801162800002590ORYBIOFRAMEX18022887001802384100001170MEXMUCBIOORY_007b4395418c9289b9abac07df30ab00_66919&search_date=15122026&expected_price_uuid=01a27989-c6a9-8031-6671-d405090044fb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IEz92TwBkF4yu33npHdBow&expected_price_source=share&expected_price_currency=eur&expected_price=748"
           },
-          "offers": 2,
+          "offers": 1,
           "failed": false
         },
         {
