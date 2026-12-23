@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T13:24:17.997Z",
+  "generatedAt": "2026-12-23T22:42:22.537Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -92,24 +92,24 @@
         {
           "month": "2026-12",
           "best": {
-            "price": 1101,
-            "departDate": "2026-12-23",
-            "returnDate": "2027-01-07",
-            "stayDays": 15,
+            "price": 1179,
+            "departDate": "2026-12-27",
+            "returnDate": "2027-01-10",
+            "stayDays": 14,
             "originAirport": "CDG",
             "destinationAirport": "NRT",
-            "airline": "TW",
+            "airline": "TK",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR2312TYO07011?t=TW17980542001798221300002305CDGICNNRT17993481001799427000001795NRTICNCDG_806b369955ed9b0f1318703e7733a878_99012&search_date=17122026&expected_price_uuid=01a281be-29e3-8031-6121-b4da3227d581&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=_HmF7evP5jNm6BrY-THMFw&expected_price_source=share&expected_price_currency=eur&expected_price=1101"
+            "link": "https://www.aviasales.fr/search/PAR2712TYO10011?t=TK17983932001798485000001050CDGISTNRT17995758001799660100001885NRTISTCDG_044b002a42b82d57e98bf5ec0678b0ef_105119&search_date=20122026&expected_price_uuid=01a29375-cea4-8030-af37-8bf002a3c0b8&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=lHKGdWqwP-wPpZhhMvQsGQ&expected_price_source=share&expected_price_currency=eur&expected_price=1179"
           },
-          "offers": 2,
+          "offers": 1,
           "failed": false
         },
         {
           "month": "2027-01",
           "best": {
-            "price": 719,
+            "price": 720,
             "departDate": "2027-01-18",
             "returnDate": "2027-02-11",
             "stayDays": 24,
@@ -118,9 +118,9 @@
             "airline": "KE",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR1801TYO11021?t=KE18003060001800447900001885CDGICNNRT18023745001802449500001730NRTICNCDG_957a666969429721be8f804b8c5b0f8b_63493&search_date=23122026&expected_price_uuid=01a2a090-18cc-8030-ac8b-0a98ac1c8ff0&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AiIn4qW2qfIhpoIQPfX44w&expected_price_source=share&expected_price_currency=eur&expected_price=719"
+            "link": "https://www.aviasales.fr/search/PAR1801TYO11021?t=KE18003060001800447900001885CDGICNNRT18023745001802449500001730NRTICNCDG_957a666969429721be8f804b8c5b0f8b_63493&search_date=23122026&expected_price_uuid=01a2a090-18cc-8030-ac8b-0a98ac1c8ff0&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AiIn4qW2qfIhpoIQPfX44w&expected_price_source=share&expected_price_currency=eur&expected_price=720"
           },
-          "offers": 9,
+          "offers": 7,
           "failed": false
         },
         {
@@ -154,7 +154,7 @@
             "returnTransfers": 1,
             "link": "https://www.aviasales.fr/search/PAR0303TYO22031?t=CA18041022001804251000002000CDGPEKHND18057384001805823600001900HNDPEKCDG_2c2408a0e191ed0707334a2d1a11e01f_72805&search_date=19122026&expected_price_uuid=01a28fb3-f810-8030-692d-07891cd8aaa6&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=g5y7WpaLFAgDE6ycq0Eflg&expected_price_source=share&expected_price_currency=eur&expected_price=820"
           },
-          "offers": 10,
+          "offers": 6,
           "failed": false
         },
         {
