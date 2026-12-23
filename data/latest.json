@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T05:27:01.179Z",
+  "generatedAt": "2026-12-23T13:24:17.997Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -109,7 +109,7 @@
         {
           "month": "2027-01",
           "best": {
-            "price": 718,
+            "price": 719,
             "departDate": "2027-01-18",
             "returnDate": "2027-02-11",
             "stayDays": 24,
@@ -118,9 +118,9 @@
             "airline": "KE",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR1801TYO11021?t=KE18003060001800447900001885CDGICNNRT18023745001802449500001730NRTICNCDG_957a666969429721be8f804b8c5b0f8b_63493&search_date=23122026&expected_price_uuid=01a2a090-18cc-8030-ac8b-0a98ac1c8ff0&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AiIn4qW2qfIhpoIQPfX44w&expected_price_source=share&expected_price_currency=eur&expected_price=718"
+            "link": "https://www.aviasales.fr/search/PAR1801TYO11021?t=KE18003060001800447900001885CDGICNNRT18023745001802449500001730NRTICNCDG_957a666969429721be8f804b8c5b0f8b_63493&search_date=23122026&expected_price_uuid=01a2a090-18cc-8030-ac8b-0a98ac1c8ff0&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=AiIn4qW2qfIhpoIQPfX44w&expected_price_source=share&expected_price_currency=eur&expected_price=719"
           },
-          "offers": 6,
+          "offers": 9,
           "failed": false
         },
         {
@@ -154,7 +154,7 @@
             "returnTransfers": 1,
             "link": "https://www.aviasales.fr/search/PAR0303TYO22031?t=CA18041022001804251000002000CDGPEKHND18057384001805823600001900HNDPEKCDG_2c2408a0e191ed0707334a2d1a11e01f_72805&search_date=19122026&expected_price_uuid=01a28fb3-f810-8030-692d-07891cd8aaa6&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=g5y7WpaLFAgDE6ycq0Eflg&expected_price_source=share&expected_price_currency=eur&expected_price=820"
           },
-          "offers": 11,
+          "offers": 10,
           "failed": false
         },
         {
