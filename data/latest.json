@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T13:31:30.201Z",
+  "generatedAt": "2026-12-24T22:36:48.230Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -143,7 +143,7 @@
         {
           "month": "2027-03",
           "best": {
-            "price": 718,
+            "price": 717,
             "departDate": "2027-03-01",
             "returnDate": "2027-03-16",
             "stayDays": 15,
@@ -152,7 +152,7 @@
             "airline": "KE",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR0103TYO16031?t=KE18039348001804022700000985CDGICNNRT18052296001805300700001665NRTICNCDG_f178cc64a9d7d33752f6fd368a2d4037_63599&search_date=24122026&expected_price_uuid=01a2a71b-9dc2-8030-6bec-6ed27baf5dbb&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pfkvCAx_fX-tndjSi2BehA&expected_price_source=share&expected_price_currency=eur&expected_price=718"
+            "link": "https://www.aviasales.fr/search/PAR0103TYO16031?t=KE18039348001804022700000985CDGICNNRT18052296001805300700001665NRTICNCDG_f178cc64a9d7d33752f6fd368a2d4037_63599&search_date=24122026&expected_price_uuid=01a2a71b-9dc2-8030-6bec-6ed27baf5dbb&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pfkvCAx_fX-tndjSi2BehA&expected_price_source=share&expected_price_currency=eur&expected_price=717"
           },
           "offers": 5,
           "failed": false
