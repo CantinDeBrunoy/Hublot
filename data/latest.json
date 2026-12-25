@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T05:16:14.592Z",
+  "generatedAt": "2026-12-25T13:22:17.626Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -26,8 +26,19 @@
         },
         {
           "month": "2027-01",
-          "best": null,
-          "offers": 0,
+          "best": {
+            "price": 974,
+            "departDate": "2027-01-12",
+            "returnDate": "2027-02-06",
+            "stayDays": 25,
+            "originAirport": "ORY",
+            "destinationAirport": "MEX",
+            "airline": "BF",
+            "transfers": 1,
+            "returnTransfers": 1,
+            "link": "https://www.aviasales.fr/search/PAR1201MEX06021?t=BF17997648001799863500002065ORYMIAMEX18019071001802001600001155MEXMIAORY_c4a9a0cf9d22e8bc882ac1063b404ebf_85515&search_date=25122026&expected_price_uuid=01a2ad1e-e095-8030-2610-bcb87e4ff1ba&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6d1tQGyx1zTOqPYp7IXhWw&expected_price_source=share&expected_price_currency=eur&expected_price=974"
+          },
+          "offers": 3,
           "failed": false
         },
         {
@@ -188,7 +199,7 @@
             "returnTransfers": 2,
             "link": "https://www.aviasales.fr/search/PAR1905TYO14061?t=CZ18107103001810822800001455CDGFRACANHND18129876001813056000001560HNDCANFRACDG_e874364e9ea50fc672e58b80597ff716_68452&search_date=22122026&expected_price_uuid=01a29f49-8a77-8030-a2c9-84fbec6eab6a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DCV-ti0K6Z0J1hvj9uwIUA&expected_price_source=share&expected_price_currency=eur&expected_price=774"
           },
-          "offers": 5,
+          "offers": 6,
           "failed": false
         }
       ]
