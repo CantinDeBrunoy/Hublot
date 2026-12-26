@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T05:14:33.166Z",
+  "generatedAt": "2026-12-26T12:41:16.441Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -165,7 +165,7 @@
             "returnTransfers": 1,
             "link": "https://www.aviasales.fr/search/PAR0103TYO16031?t=KE18039348001804022700000985CDGICNNRT18052296001805300700001665NRTICNCDG_f178cc64a9d7d33752f6fd368a2d4037_63599&search_date=24122026&expected_price_uuid=01a2a71b-9dc2-8030-6bec-6ed27baf5dbb&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pfkvCAx_fX-tndjSi2BehA&expected_price_source=share&expected_price_currency=eur&expected_price=717"
           },
-          "offers": 5,
+          "offers": 4,
           "failed": false
         },
         {
@@ -176,11 +176,11 @@
             "returnDate": "2027-04-25",
             "stayDays": 20,
             "originAirport": "CDG",
-            "destinationAirport": "NRT",
+            "destinationAirport": "HND",
             "airline": "VY",
             "transfers": 3,
-            "returnTransfers": 3,
-            "link": "https://www.aviasales.fr/search/PAR0504TYO25041?t=TR18069612001807254300004465CDGBCNATHSINNRT18086412001808815500003325NRTSINATHBCNORY_3ff04ac85aab08d55af10bcc004f3684_76919&search_date=21122026&expected_price_uuid=01a297e7-74e3-8030-af4b-b7f13805e66f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TCFta7sF31ihg7lUdGx8tw&expected_price_source=share&expected_price_currency=eur&expected_price=866"
+            "returnTransfers": 2,
+            "link": "https://www.aviasales.fr/search/PAR0504TYO25041?t=TR18069612001807232400004100CDGBCNATHSINHND18086412001808778300002705NRTSINATHORY_be8451c9d0929eceeec6a7dffd2225bd_75995&search_date=26122026&expected_price_uuid=01a2b16e-fe68-8030-69bc-6c9e4107fb3e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XAavnzDOeDI0JhKujUd9qg&expected_price_source=share&expected_price_currency=eur&expected_price=866"
           },
           "offers": 3,
           "failed": false
