@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T23:17:38.431Z",
+  "generatedAt": "2027-01-01T05:59:33.414Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -18,12 +18,6 @@
       "maxDays": 60,
       "deals": [],
       "months": [
-        {
-          "month": "2026-12",
-          "best": null,
-          "offers": 0,
-          "failed": false
-        },
         {
           "month": "2027-01",
           "best": {
@@ -89,12 +83,6 @@
       "maxDays": 60,
       "deals": [],
       "months": [
-        {
-          "month": "2026-12",
-          "best": null,
-          "offers": 0,
-          "failed": false
-        },
         {
           "month": "2027-01",
           "best": {
@@ -166,7 +154,7 @@
         {
           "month": "2027-05",
           "best": {
-            "price": 607,
+            "price": 625,
             "departDate": "2027-05-17",
             "returnDate": "2027-06-16",
             "stayDays": 30,
@@ -175,9 +163,9 @@
             "airline": "MF",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR1705TYO16061?t=MF18105564001810647900001105CDGXMNNRT18131577001813215300001380NRTXMNCDG_53ba6a9d51947b33174b8090d8bf45a2_53738&search_date=31122026&expected_price_uuid=01a2cda6-8855-8030-68f5-f46f5d209f68&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Vlt7EN49ONuCR0iMO3jbUA&expected_price_source=share&expected_price_currency=eur&expected_price=607"
+            "link": "https://www.aviasales.fr/search/PAR1705TYO16061?t=MF18105564001810647900001105CDGXMNNRT18131577001813215300001380NRTXMNCDG_53ba6a9d51947b33174b8090d8bf45a2_55258&search_date=01012027&expected_price_uuid=01a2cec9-2ba3-8030-a447-3202c93371ec&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=Vlt7EN49ONuCR0iMO3jbUA&expected_price_source=share&expected_price_currency=eur&expected_price=625"
           },
-          "offers": 9,
+          "offers": 10,
           "failed": false
         }
       ]
