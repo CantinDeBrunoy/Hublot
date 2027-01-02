@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T23:24:41.538Z",
+  "generatedAt": "2027-01-02T05:29:54.447Z",
   "currency": "eur",
   "origins": [
     "CDG",
@@ -92,7 +92,7 @@
         {
           "month": "2027-02",
           "best": {
-            "price": 690,
+            "price": 689,
             "departDate": "2027-02-01",
             "returnDate": "2027-03-07",
             "stayDays": 34,
@@ -101,7 +101,7 @@
             "airline": "U2",
             "transfers": 2,
             "returnTransfers": 2,
-            "link": "https://www.aviasales.fr/search/PAR0102TYO07031?t=CA18014652001801597800001730CDGMXPPEKHND18044478001804518000001650NRTPVGMXPCDG_64710caf2560dd9a8dab5aad558ccb34_60950&search_date=01012027&expected_price_uuid=01a2d364-d16c-8040-2d9c-758f07077cdd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4rdu9dUx1gr4tNXz9pWVyw&expected_price_source=share&expected_price_currency=eur&expected_price=690"
+            "link": "https://www.aviasales.fr/search/PAR0102TYO07031?t=CA18014652001801597800001730CDGMXPPEKHND18044478001804518000001650NRTPVGMXPCDG_64710caf2560dd9a8dab5aad558ccb34_60956&search_date=02012027&expected_price_uuid=01a2d4ad-bfec-8040-2ae5-6b01caa49451&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4rdu9dUx1gr4tNXz9pWVyw&expected_price_source=share&expected_price_currency=eur&expected_price=689"
           },
           "offers": 4,
           "failed": false
@@ -143,7 +143,7 @@
         {
           "month": "2027-05",
           "best": {
-            "price": 646,
+            "price": 649,
             "departDate": "2027-05-17",
             "returnDate": "2027-06-16",
             "stayDays": 30,
@@ -152,7 +152,7 @@
             "airline": "MF",
             "transfers": 1,
             "returnTransfers": 1,
-            "link": "https://www.aviasales.fr/search/PAR1705TYO16061?t=MF18105564001810647900001105CDGXMNNRT18131577001813215300001380NRTXMNCDG_53ba6a9d51947b33174b8090d8bf45a2_57120&search_date=01012027&expected_price_uuid=01a2d35e-e5d8-8031-664e-e00675185f96&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=Vlt7EN49ONuCR0iMO3jbUA&expected_price_source=share&expected_price_currency=eur&expected_price=646"
+            "link": "https://www.aviasales.fr/search/PAR1705TYO16061?t=MF18105564001810647900001105CDGXMNNRT18131577001813215300001380NRTXMNCDG_53ba6a9d51947b33174b8090d8bf45a2_57391&search_date=01012027&expected_price_uuid=01a2d3a5-cd02-8030-ede1-f0911e896739&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=Vlt7EN49ONuCR0iMO3jbUA&expected_price_source=share&expected_price_currency=eur&expected_price=649"
           },
           "offers": 10,
           "failed": false
